@@ -1,0 +1,1 @@
+After Pull Requests are merged send a message to Nick Ruest (IRC: @ruebot) to update the atlas.hashicorp.com box `islandora/islandora-base` for this repo.
