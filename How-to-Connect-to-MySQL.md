@@ -3,7 +3,6 @@ These instructions are for connecting to islandora_vagrant but this illustrates 
 Use [MySQL Workbench](https://www.mysql.com/products/workbench/) to connect. 
 
 ## Configuring MySQL Workbench
-***
 
 | Connection         | Parameters               |
 |--------------------|--------------------------|
